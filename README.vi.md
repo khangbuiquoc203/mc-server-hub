@@ -21,7 +21,7 @@ Log của mọi server nằm trong một cửa sổ. Lệnh được gửi đún
 
 Máy chỉ để chạy server không cần Python. Java vẫn là Java mà file BAT của bạn đang gọi.
 
-Copy cả thư mục `dist/MCServerHub` sang máy Windows 10/11 64-bit và mở `MCServerHub.exe`.
+Tải file zip Windows ở [Releases](https://github.com/khangbuiquoc203/mc-server-hub/releases), giải nén, rồi chạy `MCServerHub.exe`. Config và log được tạo cạnh file exe.
 
 Từ source, với Python 3.11 trở lên:
 

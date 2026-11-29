@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mc-server-hub"
-version = "1.0.0"
+version = "1.0.1"
 description = "Windows desktop hub for running and watching multiple Minecraft servers."
 readme = "README.md"
 license = "MIT"

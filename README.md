@@ -23,7 +23,7 @@ It puts every console in one window, sends a command to the server you selected,
 
 The computer that only runs servers does not need Python. It does need the Java build your BAT file already calls.
 
-Download or build `dist/MCServerHub/`, then copy that whole folder to the server machine and run `MCServerHub.exe`.
+Download the Windows zip from [Releases](https://github.com/khangbuiquoc203/mc-server-hub/releases), extract it, and run `MCServerHub.exe`. Config and logs are created beside the exe.
 
 From source, on Windows 10 or 11 64-bit with Python 3.11+:
 
